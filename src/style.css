@@ -1,5 +1,22 @@
 @import "bootstrap/dist/css/bootstrap.min.css";
 
 body{
-    background: white;
+    background-image: url("https://i.pinimg.com/736x/36/f9/b6/36f9b6a35e809f9a5d6a4e5c8b18bdd3.jpg");
 }
+.heart{
+    font-size: 50px;
+    color: red;
+}
+.diamond{
+    font-size: 50px;
+    color: red;
+}
+.club{
+    font-size: 50px;
+    color: black;
+}
+.spades{
+    font-size: 50px;
+    color: black;
+}
+
